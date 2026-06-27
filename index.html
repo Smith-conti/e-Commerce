@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>iTech Store</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="navbar-placeholder" data-page="index"></div>
+  <div class="scroll-indicator" id="scrollIndicator"></div>
+
+  <!-- Hero -->
+  <section class="hero d-flex align-items-center justify-content-center text-center" id="heroSection">
+    <div class="container">
+      <h2 class="hero-subtitle" id="heroSub">Nuevo</h2>
+      <h1 class="hero-title" id="heroTitle">iPhone 16 Pro</h1>
+      <p class="hero-text" id="heroText">Diseñado para el futuro. Potencia extraordinaria. Materiales premium.</p>
+      <button class="hero-link btn-add-hero" data-id="1" id="heroBtn">Comprar <i class="fas fa-chevron-right ms-1"></i></button>
+    </div>
+  </section>
+
+  <!-- Categories -->
+  <section class="py-4 bg-light">
+    <div class="container">
+      <div class="row g-2" id="categoryFilter">
+        <div class="col-6 col-md-3 col-lg category-col">
+          <button class="btn btn-outline-dark w-100 category-btn active" data-category="all">
+            <i class="fas fa-th-large d-block fs-4 mb-1"></i><small>Todo</small>
+          </button>
+        </div>
+        <div class="col-6 col-md-3 col-lg category-col">
+          <button class="btn btn-outline-dark w-100 category-btn" data-category="iphone">
+            <i class="fas fa-mobile-alt d-block fs-4 mb-1"></i><small>iPhone</small>
+          </button>
+        </div>
+        <div class="col-6 col-md-3 col-lg category-col">
+          <button class="btn btn-outline-dark w-100 category-btn" data-category="mac">
+            <i class="fas fa-laptop d-block fs-4 mb-1"></i><small>Mac</small>
+          </button>
+        </div>
+        <div class="col-6 col-md-3 col-lg category-col">
+          <button class="btn btn-outline-dark w-100 category-btn" data-category="ipad">
+            <i class="fas fa-tablet-alt d-block fs-4 mb-1"></i><small>iPad</small>
+          </button>
+        </div>
+        <div class="col-6 col-md-3 col-lg category-col">
+          <button class="btn btn-outline-dark w-100 category-btn" data-category="watch">
+            <i class="fas fa-clock d-block fs-4 mb-1"></i><small>Watch</small>
+          </button>
+        </div>
+        <div class="col-6 col-md-3 col-lg category-col">
+          <button class="btn btn-outline-dark w-100 category-btn" data-category="audio">
+            <i class="fas fa-headphones d-block fs-4 mb-1"></i><small>Audio</small>
+          </button>
+        </div>
+        <div class="col-6 col-md-3 col-lg category-col">
+          <button class="btn btn-outline-dark w-100 category-btn" data-category="accesorios">
+            <i class="fas fa-plug d-block fs-4 mb-1"></i><small>Accesorios</small>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Products -->
+  <section class="py-5">
+    <div class="container">
+      <div class="d-flex justify-content-between align-items-center mb-4 flex-wrap gap-2">
+        <h3 class="fw-semibold mb-0" id="sectionTitle">Todos los productos</h3>
+        <div class="d-flex gap-2">
+          <div class="input-group" style="max-width:260px;">
+            <span class="input-group-text"><i class="fas fa-search text-muted"></i></span>
+            <input class="form-control" type="search" placeholder="Buscar..." id="searchInput">
+          </div>
+          <select class="form-select" id="sortSelect" style="width:auto;">
+            <option value="default">Ordenar</option>
+            <option value="price-asc">Menor precio</option>
+            <option value="price-desc">Mayor precio</option>
+            <option value="name">A-Z</option>
+          </select>
+        </div>
+      </div>
+      <div class="row g-4" id="productGrid"></div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section class="py-5 bg-light">
+    <div class="container text-center">
+      <h3 class="fw-semibold mb-5">¿Por qué iTech Store?</h3>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="p-4">
+            <i class="fas fa-rocket fa-3x text-muted mb-3"></i>
+            <h5>Tecnología de punta</h5>
+            <p class="text-muted small">Los dispositivos más innovadores del mercado con rendimiento excepcional.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="p-4">
+            <i class="fas fa-shield-alt fa-3x text-muted mb-3"></i>
+            <h5>Compra segura</h5>
+            <p class="text-muted small">Pagos protegidos y envío rápido. Tu satisfacción está garantizada.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="p-4">
+            <i class="fas fa-headset fa-3x text-muted mb-3"></i>
+            <h5>Soporte 24/7</h5>
+            <p class="text-muted small">Asistencia técnica en todo momento. Garantía incluida en todos los productos.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-5">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4 mb-4">
+          <i class="fas fa-cube footer-logo"></i>
+          <p class="footer-desc">Tu tienda oficial de productos tecnológicos. Innovación y diseño en cada producto.</p>
+        </div>
+        <div class="col-md-2 mb-4">
+          <h6>Productos</h6>
+          <ul class="list-unstyled">
+            <li>iPhone</li>
+            <li>Mac</li>
+            <li>iPad</li>
+            <li>Watch</li>
+            <li>AirPods</li>
+          </ul>
+        </div>
+        <div class="col-md-2 mb-4">
+          <h6>Enlaces</h6>
+          <ul class="list-unstyled">
+            <li><a href="cart.html">Bolsa de compras</a></li>
+            <li><a href="checkout.html">Pagar</a></li>
+            <li><a href="product-detail.html?id=1">Productos</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4 mb-4">
+          <h6>Newsletter</h6>
+          <p class="footer-desc" style="max-width:100%;">Recibe ofertas exclusivas y novedades.</p>
+          <div class="newsletter-form d-flex">
+            <input type="email" class="form-control" placeholder="tu@email.com" id="newsletterInput">
+            <button class="btn-subscribe" id="newsletterBtn">Suscribir</button>
+          </div>
+        </div>
+      </div>
+      <div class="d-flex flex-wrap justify-content-between align-items-center footer-bottom">
+        <small style="color:rgba(255,255,255,0.4);font-size:0.7rem;">&copy; 2026 iTech Store &mdash; Proyecto académico</small>
+        <div>
+          <i class="fab fa-facebook me-3"></i>
+          <i class="fab fa-twitter me-3"></i>
+          <i class="fab fa-instagram me-3"></i>
+          <i class="fab fa-youtube"></i>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div id="toastContainer"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  <script src="js/data.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/utils.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>
